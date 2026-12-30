@@ -1,0 +1,121 @@
+:root {
+    color-scheme: dark;
+    --bg: #10140f;
+    --card: #1b2418;
+    --card-active: #243222;
+    --line: #3c5236;
+    --text: #f3f7ef;
+    --muted: #b7c4b0;
+    --accent: #c6f26d;
+    --warn: #f0c36a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top, rgba(198, 242, 109, 0.12), transparent 36%),
+        var(--bg);
+    color: var(--text);
+}
+
+.shell {
+    width: min(920px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 3rem 0 4rem;
+}
+
+.eyebrow {
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-size: 0.78rem;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+}
+
+.lede, .current, .hint, .countdown, .status {
+    color: var(--muted);
+}
+
+.mode {
+    display: inline-block;
+    margin: 1rem 0 0;
+    padding: 0.35rem 0.7rem;
+    border: 1px solid var(--warn);
+    color: var(--warn);
+    border-radius: 999px;
+}
+
+.systems {
+    display: grid;
+    gap: 0.9rem;
+    margin-top: 2rem;
+}
+
+.system {
+    width: 100%;
+    text-align: left;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: inherit;
+    border-radius: 18px;
+    padding: 1.1rem 1.2rem;
+    cursor: pointer;
+}
+
+.system.active, .system:focus-visible {
+    outline: 3px solid var(--accent);
+    background: var(--card-active);
+}
+
+.system h2 {
+    margin: 0 0 0.3rem;
+    font-size: 1.35rem;
+}
+
+.system p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.meta {
+    margin-top: 0.55rem;
+    color: var(--accent);
+    font-size: 0.92rem;
+}
+
+dialog {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: #172016;
+    color: var(--text);
+    width: min(420px, calc(100% - 2rem));
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.6rem;
+}
+
+button.primary, button.secondary {
+    border: 0;
+    border-radius: 999px;
+    padding: 0.65rem 1rem;
+    cursor: pointer;
+}
+
+button.primary { background: var(--accent); color: #14200c; }
+button.secondary { background: #2c3828; color: var(--text); }
+
+@media (max-width: 640px) {
+    .shell { padding-top: 1.5rem; }
+}

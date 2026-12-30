@@ -1,0 +1,12 @@
+[Unit]
+Description=Raspberry Pi operating-system boot menu
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/pi-boot-launcher
+ExecStart=/usr/bin/python3 -m pi_boot_launcher serve --host 127.0.0.1 --port 8765
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
