@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspberry Pi boot menu</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="shell">
+        <header>
+            <p class="eyebrow">Raspberry Pi</p>
+            <h1 id="title">Boot menu</h1>
+            <p class="lede">Choose which operating system starts next.</p>
+            <p id="mode" class="mode" hidden></p>
+            <p id="current" class="current"></p>
+        </header>
+
+        <section id="systems" class="systems" aria-label="Operating systems"></section>
+
+        <p id="countdown" class="countdown" hidden></p>
+        <p id="status" class="status" role="status"></p>
+        <p class="hint">Arrow keys move. Enter boots the highlighted system. Number keys select directly.</p>
+    </main>
+
+    <dialog id="confirm">
+        <form method="dialog">
+            <h2 id="confirm-title">Boot this system?</h2>
+            <p id="confirm-body"></p>
+            <div class="dialog-actions">
+                <button value="cancel" class="secondary">Cancel</button>
+                <button value="boot" class="primary" id="confirm-boot">Boot</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="/app.js"></script>
+</body>
+</html>

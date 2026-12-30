@@ -1,0 +1,26 @@
+{
+  "title": "Raspberry Pi boot menu",
+  "menu_partition": 1,
+  "default_id": "raspberry-pi-os",
+  "countdown_seconds": 0,
+  "systems": [
+    {
+      "id": "raspberry-pi-os",
+      "name": "Raspberry Pi OS",
+      "boot_partition": 2,
+      "description": "Main desktop system"
+    },
+    {
+      "id": "libreelec",
+      "name": "LibreELEC",
+      "boot_partition": 3,
+      "description": "Media center"
+    },
+    {
+      "id": "boot-menu",
+      "name": "Boot menu",
+      "boot_partition": 1,
+      "description": "Stay on this selector"
+    }
+  ]
+}
